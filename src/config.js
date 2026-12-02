@@ -1,10 +1,10 @@
 /*
  * NetraNext — production configuration.
- * This is the ONLY file you need to edit to connect real services.
+ * This is the ONLY file you need to edit to connect real services (Next.js build: src/config.js).
  * Nothing secret belongs here (or anywhere in this static site):
  * API keys / tokens must live server-side on the endpoint you configure.
  */
-window.NETRANEXT_CONFIG = {
+export const NETRANEXT_CONFIG = {
 
   // Canonical production origin (used by canonical link, sitemap, structured data).
   // Update if the production domain changes.
