@@ -12,8 +12,9 @@ export const NETRANEXT_CONFIG = {
 
   // Existing product routes. Update only if the routes change.
   links: {
-    login: 'https://netranext.com/login',
-    register: 'https://netranext.com/tenant-onboarding',
+    // Same-origin paths: the site is served by Frappe at "/", next to /app, /login, /tenant-onboarding.
+    login: '/login#login',
+    register: '/tenant-onboarding',
     privacy: 'https://netranext.com/privacy-policy',
     terms: 'https://netranext.com/terms-conditions',
     deleteAccount: 'https://netranext.com/delete-account'
@@ -31,7 +32,7 @@ export const NETRANEXT_CONFIG = {
   //   2. Paste its URL below. Until then the form honestly reports that
   //      online submission is not yet available.
   demoForm: {
-    endpoint: '',            // e.g. 'https://erp.example.com/api/method/netranext.leads.submit_demo_request'
+    endpoint: '/api/method/netranext.apis.v1.contact_us.submit_demo_request',  // creates a "Contact Us" doc. e.g. 'https://erp.example.com/api/method/netranext.leads.submit_demo_request'
     successMessage: "Thanks! We'll be in touch shortly to schedule your demo.",
     minSubmitSeconds: 2,     // anti-spam: reject submissions faster than this
     maxMessageLength: 2000

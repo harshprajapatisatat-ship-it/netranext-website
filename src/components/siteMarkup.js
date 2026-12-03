@@ -19,7 +19,7 @@ export const siteMarkup = `<div class="progress" aria-hidden="true"></div>
       <li><a href="#faq">FAQ</a></li>
     </ul>
     <div class="actions">
-      <a class="login" href="https://netranext.com/login">Login</a>
+      <a class="login" href="/login#login">Login</a>
       <a class="btn btn-primary" href="#demo">Book a demo</a>
     </div>
     <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -37,7 +37,7 @@ export const siteMarkup = `<div class="progress" aria-hidden="true"></div>
       <p class="lead reveal" style="--d:.16s">NetraNext gives you an AI-powered eye on your workforce outside the office. Employees check in with their face, supervisors capture whole crews in one photo, and GPS trip data becomes ERPNext expense claims automatically.</p>
       <div class="ctas reveal" style="--d:.24s">
         <a class="btn btn-primary" href="#demo">Request a demo <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="https://netranext.com/tenant-onboarding">Register your organization</a>
+        <a class="btn btn-ghost" href="/tenant-onboarding">Register your organization</a>
       </div>
       <div class="chips reveal" style="--d:.32s">
         <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="11" r="3"/></svg>AI Face Detection</span>
@@ -350,8 +350,8 @@ export const siteMarkup = `<div class="progress" aria-hidden="true"></div>
       <img src="/logo.png" alt="NetraNext" width="158" height="39" style="height:34px;width:auto">
     </a>
     <nav>
-      <a href="https://netranext.com/tenant-onboarding">Register</a>
-      <a href="https://netranext.com/login">Login</a>
+      <a href="/tenant-onboarding">Register</a>
+      <a href="/login#login">Login</a>
       <a href="https://netranext.com/privacy-policy">Privacy Policy</a>
       <a href="https://netranext.com/terms-conditions">Terms &amp; Conditions</a>
       <a href="https://netranext.com/delete-account">Delete Account</a>
